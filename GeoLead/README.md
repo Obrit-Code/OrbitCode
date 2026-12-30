@@ -1,3 +1,4 @@
+![Uploading Screenshot_2026_12_31_01_47_48_82_0a436d2d89d9565bf196685e451a2ffb.jpg…]()
 # OrbitCode — Portfolio
 
 Personal portfolio & showcase of my software projects: native Android apps (**Kotlin**, **Jetpack Compose**), custom UI systems, and automation tools.
