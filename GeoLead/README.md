@@ -17,11 +17,7 @@ Personal portfolio & showcase of my software projects: native Android apps (**Ko
 #### Скриншоты
 | Поиск | Карта | Лиды | Опции |
 | :---: | :---: | :---: | :---: |
-| <img width="1080" height="2354" alt="Screenshot_2026_12_31_01_47_48_82_0a436d2d89d9565bf196685e451a2ffb" src="https://github.com/user-attachments/assets/508335d6-1ff0-4863-b486-e89321a2a7c7" />
-| <img width="1080" height="2354" alt="Screenshot_2026_12_31_01_47_55_09_0a436d2d89d9565bf196685e451a2ffb" src="https://github.com/user-attachments/assets/58358e24-df61-4c28-b9e8-aeddd241853d" />
- | <img width="1080" height="2354" alt="Screenshot_2026_12_31_01_47_56_91_0a436d2d89d9565bf196685e451a2ffb" src="https://github.com/user-attachments/assets/8558b886-7183-4c94-9338-3d5f9b2cca43" />
- | <img width="1080" height="2354" alt="Screenshot_2026_12_31_01_48_02_66_0a436d2d89d9565bf196685e451a2ffb" src="https://github.com/user-attachments/assets/9e34c51e-84ed-4414-8519-c37a7fc475f5" />
- |
+| <img width="210" alt="Поиск" src="https://github.com/user-attachments/assets/508335d6-1ff0-4863-b486-e89321a2a7c7" /> | <img width="210" alt="Карта" src="https://github.com/user-attachments/assets/58358e24-df61-4c28-b9e8-aeddd241853d" /> | <img width="210" alt="Лиды" src="https://github.com/user-attachments/assets/8558b886-7183-4c94-9338-3d5f9b2cca43" /> | <img width="210" alt="Опции" src="https://github.com/user-attachments/assets/9e34c51e-84ed-4414-8519-c37a7fc475f5" /> |
 
 #### Основные возможности
 - **Поиск по карте и мультизональность:** выбор точки и радиуса на интерактивной карте (до 150 км) и сканирование до 3 дополнительных зон за один запуск через **Overpass API (OpenStreetMap)**.
