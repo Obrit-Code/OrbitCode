@@ -1,4 +1,4 @@
-![Uploading Screenshot_2026_12_31_01_47_48_82_0a436d2d89d9565bf196685e451a2ffb.jpg…]()
+
 # OrbitCode — Portfolio
 
 Personal portfolio & showcase of my software projects: native Android apps (**Kotlin**, **Jetpack Compose**), custom UI systems, and automation tools.
@@ -17,7 +17,7 @@ Personal portfolio & showcase of my software projects: native Android apps (**Ko
 #### Скриншоты
 | Поиск | Карта | Лиды | Опции |
 | :---: | :---: | :---: | :---: |
-| *перетащи скриншот* | *перетащи скриншот* | *перетащи скриншот* | *перетащи скриншот* |
+| ![Uploading Screenshot_2026_12_31_01_47_48_82_0a436d2d89d9565bf196685e451a2ffb.jpg…]() | *перетащи скриншот* | *перетащи скриншот* | *перетащи скриншот* |
 
 #### Основные возможности
 - **Поиск по карте и мультизональность:** выбор точки и радиуса на интерактивной карте (до 150 км) и сканирование до 3 дополнительных зон за один запуск через **Overpass API (OpenStreetMap)**.
